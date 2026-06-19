@@ -1,0 +1,29 @@
+# Java build files
+target/
+build/
+*.class
+*.jar
+*.war
+
+# IntelliJ files
+.idea/
+*.iml
+out/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+application-local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Maven wrapper logs
+.mvn/wrapper/maven-wrapper.jar
+
+# Node modules (if frontend exists)
+node_modules/
+dist/
